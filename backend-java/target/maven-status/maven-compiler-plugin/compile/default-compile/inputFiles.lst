@@ -1,0 +1,12 @@
+/app/backend-java/src/main/java/com/ofbiz/wrapper/model/ConnectionStatus.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/config/OFBizConfig.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/model/ServiceInvocationRequest.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/model/ServiceParameter.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/client/OFBizClient.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/model/ServiceInvocationResponse.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/config/WebConfig.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/service/OFBizServiceService.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/model/OFBizService.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/OfbizWrapperApplication.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/repository/ServiceRepository.java
+/app/backend-java/src/main/java/com/ofbiz/wrapper/controller/OFBizServiceController.java
